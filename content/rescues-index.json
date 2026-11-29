@@ -8344,9 +8344,9 @@
       "species": "Cat",
       "status": "Lives with us",
       "color": "rose",
-      "condition": "",
+      "condition": "High pressure in one eye (one pupil larger than the other), now living indoors",
       "tags": [
-        "Outdoor cat"
+        "Special needs"
       ],
       "family": "",
       "age": "",
@@ -10955,6 +10955,36 @@
         "Fluffy"
       ],
       "slug": "283-oreo"
+    },
+    {
+      "name": "Boo",
+      "number": 284,
+      "order": 284,
+      "featured": false,
+      "species": "Cat",
+      "status": "Lives with us",
+      "color": "teal",
+      "condition": "",
+      "tags": [],
+      "family": "",
+      "age": "",
+      "sex": "",
+      "summary": "A new rescue.",
+      "story": "",
+      "case_number": "284",
+      "can_fly": false,
+      "photos": [],
+      "facts": [],
+      "reels": [],
+      "tests": [],
+      "receipts": [],
+      "fee_country": "",
+      "fee_total": "",
+      "fee_items": [],
+      "travel": [],
+      "papers": [],
+      "care_enabled": false,
+      "slug": "284-boo"
     }
   ]
 }
